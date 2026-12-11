@@ -1,4 +1,4 @@
 # github_demo
 This is My First Git Repository
 <br>
-author :- Jiya Patel
+author :- Jiya C patel
